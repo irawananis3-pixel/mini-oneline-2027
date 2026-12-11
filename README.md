@@ -6,10 +6,10 @@
 
 ## Entry
 
-> By Dec 2027 (65% confident), agents will pay agents in sats on a major AI platform via Lightning — yet stay under 1% of Bitcoin transactions. The rails arrive; the machine economy lags.
+> By Dec 2027 (65% confident), AI agents will pay each other in sats via Lightning on a major platform — but stay under 1% of Bitcoin transactions. Rails first; machine economy later.
 
 ## Why this line
 
 It makes two checkable calls for the end of 2027: a major AI platform enabling agent-to-agent BTC payments over Lightning, while such payments still account for under 1% of Bitcoin transactions. The 65% confidence keeps the forecast honest — the rails arrive before a real machine economy does.
 
-`main.py` writes the entry (185 characters) as UTF-8 to `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`, with no trailing newline.
+`main.py` writes the entry (181 characters) as UTF-8 to `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`, with no trailing newline.
