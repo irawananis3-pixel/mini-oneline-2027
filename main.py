@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "By Dec 2027 (65% confident), a major AI platform will let agents pay "
-    "each other in BTC over Lightning, yet agent-initiated payments will "
-    "remain under 1% of Bitcoin transactions."
+    "By Dec 2027 (65% confident), agents will pay agents in sats on a major "
+    "AI platform via Lightning — yet stay under 1% of Bitcoin transactions. "
+    "The rails arrive; the machine economy lags."
 )
 
 
